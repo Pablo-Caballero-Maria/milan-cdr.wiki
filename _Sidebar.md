@@ -13,5 +13,5 @@
 **Proyecto**
 - [Desarrollo y pruebas](Desarrollo-y-pruebas)
 - [Preguntas frecuentes](Preguntas-frecuentes)
-- [Memoria (PDF) ↗](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/CDRMilan.pdf)
+- [Memoria (PDF) ↗](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/memoria/memoria.pdf)
 - [Registro de cambios ↗](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/CHANGELOG.md)

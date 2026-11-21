@@ -1,4 +1,4 @@
-Todas las tablas están en [`results/informe.md`](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/results/informe.md) y en la [memoria](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/CDRMilan.pdf); las
+Todas las tablas están en [`results/informe.md`](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/results/informe.md) y en la [memoria](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/memoria/memoria.pdf); las
 figuras interactivas, en [`results/figuras/`](https://github.com/Pablo-Caballero-Maria/milan-cdr/tree/main/results/figuras).
 
 ## ¿Con quién habla Milán?

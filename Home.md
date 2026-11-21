@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://github.com/Pablo-Caballero-Maria/milan-cdr/actions/workflows/ci.yml"><img src="https://github.com/Pablo-Caballero-Maria/milan-cdr/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/Pablo-Caballero-Maria/milan-cdr/releases"><img src="https://img.shields.io/github/v/release/Pablo-Caballero-Maria/milan-cdr?label=versi%C3%B3n" alt="Versión"></a>
-  <a href="https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/CDRMilan.pdf"><img src="https://img.shields.io/badge/memoria-PDF-2160c4" alt="Memoria"></a>
+  <a href="https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/memoria/memoria.pdf"><img src="https://img.shields.io/badge/memoria-PDF-2160c4" alt="Memoria"></a>
   <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/EGZHFV"><img src="https://img.shields.io/badge/datos-doi%3A10.7910%2FDVN%2FEGZHFV-blue" alt="DOI del dataset"></a>
 </p>
 
