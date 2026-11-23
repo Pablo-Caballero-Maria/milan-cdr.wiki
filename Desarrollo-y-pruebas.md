@@ -15,7 +15,7 @@ Chromium para exportar las figuras a PNG (`uv run plotly_get_chrome` descarga un
 | --- | --- |
 | `uv run ruff check .` · `uv run ruff format --check .` | lint y formato (reglas E, W, F, I, B, UP, SIM, C4, PT, RUF, N, D, PL, PTH, RET, ARG, TC, PERF) |
 | `uv run ty check` | tipos (el paquete incluye `py.typed`) |
-| `uv run pytest` | 74 tests y los *doctests* de `src/` |
+| `uv run pytest` | 87 tests y los *doctests* de `src/` |
 | `uv run pytest --cov` | con cobertura de ramas |
 | `uv run pytest -m "not mongo"` | solo los que no necesitan MongoDB |
 | `uv build` | wheel y sdist en `dist/` |
@@ -26,6 +26,7 @@ Chromium para exportar las figuras a PNG (`uv run plotly_get_chrome` descarga un
 | --- | --- |
 | `test_parsing.py` | línea → documento, fechas y campos vacíos |
 | `test_pipelines.py` | la forma de cada pipeline |
+| `test_documents.py` | el esquema tipado: los campos de cada documento y que cada etapa sea un solo operador conocido |
 | `test_integration.py` | **contra MongoDB**: carga una semana sintética con el *loader* real, ejecuta cada pipeline y compara con la misma agregación hecha en Python; genera el informe y las 7 figuras |
 | `test_countries.py` | prefijos → países |
 | `test_dataverse.py` | descarga desde Dataverse (sin red) |
@@ -56,3 +57,14 @@ propone las actualizaciones de uv y de las Actions.
 [Versionado semántico](https://semver.org/lang/es/) y [registro de cambios](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/CHANGELOG.md). Para publicar: mover
 *Sin publicar* a una versión nueva, subir la versión en `pyproject.toml` y `CITATION.cff` (y `uv lock`), etiquetar
 (`git tag -a vX.Y.Z`) y crear la *release*.
+
+## Consultas tipadas
+
+Cada colección se usa como un `Collection[...]` de PyMongo con el `TypedDict` de su documento
+([`documents.py`](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/src/milan_cdr/documents.py)):
+`CDRDocument` (los campos de actividad, opcionales), `CellDocument` y `CellHourDocument` (las colecciones de los
+apartados 6 y 7). Cada etapa de un pipeline es un `TypedDict` de su operador (`Match`, `Group`, `Facet`, `Out`…,
+en [`pipelines.py`](https://github.com/Pablo-Caballero-Maria/milan-cdr/blob/main/src/milan_cdr/pipelines.py)).
+`ty` comprueba así los documentos que se insertan, los campos que se leen de los resultados y que ninguna etapa lleve
+un operador mal escrito; los pipelines siguen siendo los mismos diccionarios que en `mongosh` y en la memoria
+(versión 1.1.0).

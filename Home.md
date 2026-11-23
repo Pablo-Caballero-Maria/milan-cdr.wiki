@@ -32,7 +32,7 @@ decisión y lo que dicen los datos.
 | Códigos de país | 305, que corresponden a **218 países** (217 extranjeros) |
 | Celdas con datos | **9.998** de 10.000 |
 | Documentos por celda y hora | **1.679.556** |
-| Tests | **74** (unitarios, *doctests* e integración contra MongoDB) |
+| Tests | **87** (unitarios, *doctests* e integración contra MongoDB) |
 
 ```mermaid
 pie showData
