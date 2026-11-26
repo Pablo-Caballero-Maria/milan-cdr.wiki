@@ -42,4 +42,4 @@ pie showData
     "Llamadas" : 8.87
 ```
 
-Resumen en inglés en mi [portfolio](https://pablo-portfolio-woad.vercel.app/projects/milan-cdr).
+Resumen en inglés en mi [portfolio](https://pablo-caballero.vercel.app/projects/milan-cdr).
