@@ -13,8 +13,8 @@ Chromium para exportar las figuras a PNG (`uv run plotly_get_chrome` descarga un
 
 | Orden | Qué hace |
 | --- | --- |
-| `uv run ruff check .` · `uv run ruff format --check .` | lint y formato (reglas E, W, F, I, B, UP, SIM, C4, PT, RUF, N, D, PL, PTH, RET, ARG, TC, PERF) |
-| `uv run ty check` | tipos (el paquete incluye `py.typed`) |
+| `uv run ruff check .` · `uv run ruff format --check .` | lint y formato (reglas E, W, F, I, B, UP, SIM, C4, PT, RUF, N, D, PL, PTH, RET, ARG, TC, PERF y ANN: todas las firmas anotadas, tests incluidos) |
+| `uv run ty check` | tipos con ty 1.1 y el perfil común a los proyectos con Python: reglas de serie más `missing-type-argument`, `possibly-missing-*`, `possibly-unresolved-reference` y `disjoint-cast`, avisos como errores (el paquete incluye `py.typed`) |
 | `uv run pytest` | 87 tests y los *doctests* de `src/` |
 | `uv run pytest --cov` | con cobertura de ramas |
 | `uv run pytest -m "not mongo"` | solo los que no necesitan MongoDB |
